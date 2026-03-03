@@ -9,5 +9,10 @@ Crea una cartella di progetto.
 with open("input.txt", "r")as f:
     righe = f.readlines()
 
+r=""
 
-print(len(righe))
+for rs in righe:
+    r+=rs
+
+print("il numero di parole e:", len(r.split()))
+print("il numero di righe e:", len(righe))
